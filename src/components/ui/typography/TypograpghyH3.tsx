@@ -1,0 +1,14 @@
+interface TypographyH3Props {
+  text: string;
+  className?: string;
+}
+
+export function TypographyH3({ text, className = "" }: TypographyH3Props) {
+  return (
+    <h1
+      className={`scroll-m-20 text-2xl font-semibold tracking-tight ${className}`}
+    >
+      {text}
+    </h1>
+  );
+}
